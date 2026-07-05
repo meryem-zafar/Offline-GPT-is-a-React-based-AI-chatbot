@@ -1,0 +1,7 @@
+venv\Scripts\activate
+pip install fastapi uvicorn requests
+python -m uvicorn main:app --reload
+
+اگر سب ٹھیک ہے تو:
+
+Uvicorn running on http://127.0.0.1:8000
